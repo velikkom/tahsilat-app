@@ -22,7 +22,10 @@ export default function CustomerCollectionsTimeline({
       {groups.map((group) => (
         <section key={group.key}>
           <h6 className="customer-collections-timeline__month fw-bold text-uppercase mb-3">
-            {group.label}
+            <span>{group.label}</span>
+            <span className="customer-collections-timeline__month-total">
+              {formatCurrency(group.total)}
+            </span>
           </h6>
 
           <div className="customer-collections-timeline__items d-flex flex-column">

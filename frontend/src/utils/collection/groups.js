@@ -17,10 +17,13 @@ export function groupCollectionsByMonth(collections) {
         key,
         label: formatMonthYear(collection.collectionDate),
         items: [],
+        total: 0,
       });
     }
 
-    groups.get(key).items.push(collection);
+    const group = groups.get(key);
+    group.items.push(collection);
+    group.total += Number(collection.amount) || 0;
   }
 
   return Array.from(groups.values());

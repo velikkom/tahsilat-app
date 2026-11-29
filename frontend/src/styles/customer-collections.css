@@ -138,9 +138,20 @@
 /* ===== Timeline ===== */
 
 .customer-collections-timeline__month {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
   font-size: 0.8rem;
   letter-spacing: 0.05em;
   color: #2563eb;
+}
+
+.customer-collections-timeline__month-total {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 0.95rem;
+  color: #111827;
+  font-variant-numeric: tabular-nums;
 }
 
 .customer-collections-timeline__items {
@@ -229,6 +240,10 @@
 
 [data-theme="dark"] .customer-collections-table th {
   color: #9ca3af;
+}
+
+[data-theme="dark"] .customer-collections-timeline__month-total {
+  color: #f3f4f6;
 }
 
 [data-theme="dark"] .customer-collections-timeline__items {
